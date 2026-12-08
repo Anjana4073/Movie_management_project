@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Movie</title>
+</head>
+<body>
+
+    <h1>Edit Movie</h1>
+
+    <form id="editForm" enctype="multipart/form-data">
+
+        <input type="text" name="MovieName" id="MovieName" placeholder="Movie Name" required><br><br>
+
+        <input type="text" name="Director" id="Director" placeholder="Director" required><br><br>
+
+        <input type="text" name="Hero" id="Hero" placeholder="Hero" required><br><br>
+
+        <input type="text" name="Heroine" id="Heroine" placeholder="Heroine" required><br><br>
+
+        <input type="text" name="Genre" id="Genre" placeholder="Genre" required><br><br>
+
+        <input type="number" name="ReleaseYear" id="ReleaseYear" placeholder="Release Year" required><br><br>
+
+        <input type="number" name="Rating" id="Rating" placeholder="Rating" required><br><br>
+
+        <textarea name="Description" id="Description" placeholder="Description" required></textarea><br><br>
+
+        <label>Change Movie Poster:</label>
+        <input type="file" name="MoviePoster" id="MoviePoster" accept="image/*"><br><br>
+
+        <button type="submit">Update Movie</button>
+
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
